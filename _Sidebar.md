@@ -6,5 +6,5 @@
 * [3.21](https://github.com/Nephelai/Capstone/wiki/3.21-MOM)
 
 ### APIs
-
+* [REST API](https://github.com/Nephelai/Capstone/wiki/Rest-API)
 ### Research
