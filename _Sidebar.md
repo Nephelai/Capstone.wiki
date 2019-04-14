@@ -7,4 +7,5 @@
 * [3.27](https://github.com/Nephelai/Capstone/wiki/3.27)
 ### APIs
 * [REST API](https://github.com/Nephelai/Capstone/wiki/Rest-API)
+* [API 실험](https://github.com/Nephelai/Capstone/wiki/Category-API)
 ### Research
