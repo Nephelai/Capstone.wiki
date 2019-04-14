@@ -1,0 +1,3 @@
+- host/Category/1 :한식
+- host/Category/2: 중식
+- host/Category/3: 일식
