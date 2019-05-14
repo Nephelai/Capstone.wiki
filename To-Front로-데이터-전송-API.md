@@ -7,8 +7,8 @@
 ### Response 200
 {
     "rank":"1",
-    "name":"2",
+    "name":"인하각",
     "currentTable":"3",
-    "table":"4",
-    "time":"5"
+    "totalTable":"4",
+    "remainTime":"5"
 }
