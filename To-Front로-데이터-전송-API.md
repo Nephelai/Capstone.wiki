@@ -1,14 +1,30 @@
 ### Request
+- 0. 전체 데이터(GET):http://52.78.139.153:3000/categories/all
 - 1. 한식 페이지(GET):http://52.78.139.153:3000/categories/0
 - 2. 중식 페이지(GET):http://52.78.139.153:3000/categories/1
 - 3. 일식 페이지(GET):http://52.78.139.153:3000/categories/2
 
 
 ### Response 200
-{
+[{
     "rank":"1",
     "name":"인하각",
     "currentTable":"3",
     "totalTable":"4",
     "remainTime":"5"
-}
+},
+{
+    "rank":"2",
+    "name":"짜장면",
+    "currentTable":"10",
+    "totalTable":"20",
+    "remainTime":"0"
+},
+{
+    "rank":"3",
+    "name":"kingdone",
+    "currentTable":"8",
+    "totalTable":"14",
+    "remainTime":"0"
+},
+]
