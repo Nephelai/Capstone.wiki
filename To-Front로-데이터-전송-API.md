@@ -1,9 +1,9 @@
 ### Request
 - 0. 전체 데이터(GET):http://52.78.139.153:3000/categories/all
-- 1. 중식 페이지(GET):http://52.78.139.153:3000/categories/3
+- 1. 한식 페이지(GET):http://52.78.139.153:3000/categories/0
+- 3. 중식 페이지(GET):http://52.78.139.153:3000/categories/1
 - 2. 일식 페이지(GET):http://52.78.139.153:3000/categories/2
-- 3. 한식 페이지(GET):http://52.78.139.153:3000/categories/1
-- 4. 서양식 페이지(GET):http://52.78.139.153:3000/categories/4
+- 4. 서양식 페이지(GET):http://52.78.139.153:3000/categories/3
 
 ### Response 200
 [{
