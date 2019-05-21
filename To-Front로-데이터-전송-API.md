@@ -9,23 +9,32 @@
 ### Response 200
 [{
     "rank":"1",
+     "id":"2",
     "name":"인하각",
     "currentTable":"3",
     "totalTable":"4",
-    "remainTime":"5"
+    "remainTime":"5",
+     "lat":"10",
+      "lng":"15"
 },
 {
     "rank":"2",
+    "id":"2",
     "name":"짜장면",
     "currentTable":"10",
     "totalTable":"20",
-    "remainTime":"0"
+    "remainTime":"0",
+    "lat":"127",
+    "lng":"36"
 },
 {
     "rank":"3",
+    "id":"3",
     "name":"kingdone",
     "currentTable":"8",
     "totalTable":"14",
-    "remainTime":"0"
+    "remainTime":"0",
+     "lat":"27",
+    "lng":"136"
 },
 ]
