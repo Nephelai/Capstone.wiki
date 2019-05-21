@@ -4,7 +4,8 @@
 - 3. 중식 페이지(GET):http://52.78.139.153:3000/categories/1
 - 2. 일식 페이지(GET):http://52.78.139.153:3000/categories/2
 - 4. 서양식 페이지(GET):http://52.78.139.153:3000/categories/3
-
+- 5. 분식 페이지(GET):http://52.78.139.153:3000/categories/4
+- 6. 전체 페이지(GET):http://52.78.139.153:3000/categories/100
 ### Response 200
 [{
     "rank":"1",
