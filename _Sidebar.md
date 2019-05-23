@@ -8,5 +8,5 @@
 ### APIs
 * [REST API](https://github.com/Nephelai/Capstone/wiki/Rest-API)
 * [API 실험](https://github.com/Nephelai/Capstone/wiki/Category-API)
-* [API 명세](https://github.com/Nephelai/Capstone/wiki/To-Front%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EC%86%A1-API)
+* [API 명세](https://github.com/Nephelai/Capstone/wiki/API-Specification)
 ### Research
