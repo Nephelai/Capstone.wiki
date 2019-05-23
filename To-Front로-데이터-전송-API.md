@@ -1,14 +1,52 @@
-### Request
-- 0. 전체 데이터(GET):http://52.78.139.153:3000/categories/all
-- 1. 한식 페이지(GET):http://52.78.139.153:3000/categories/0
-- 3. 중식 페이지(GET):http://52.78.139.153:3000/categories/1
-- 2. 일식 페이지(GET):http://52.78.139.153:3000/categories/2
-- 4. 서양식 페이지(GET):http://52.78.139.153:3000/categories/3
-- 5. 분식 페이지(GET):http://52.78.139.153:3000/categories/4
-- 6. 전체 페이지(GET):http://52.78.139.153:3000/categories/100
-### Response 200
-[{
-    "rank":"1",
+## Request
+
+| METHOD | 요청 URL                             | 설명                        |
+| ------ | ------------------------------------ | --------------------------- |
+| GET    | http://52.78.139.153:3000/categories | 카테고리에 맞는 리스트 요청 |
+
+### Request 변수
+
+| Parameters | Type    | 필수여부 | 설명                         |
+| ---------- | ------- | -------- | ---------------------------- |
+| GET        | integer | YES      | integer에 맞는 리스트를 출력 |
+
+### Category Page
+
+| CategoryId | CategoryName(String) |
+| ---------- | -------------------- |
+| 100        | 전체(ALL List)       |
+| 0          | 한식(Korean Food)    |
+| 1          | 중식(Chinese Food)   |
+| 2          | 일식(Japanese Food)  |
+| 3          | 서양식(Western Food) |
+| 4          | 분식(BoonSik Food)   |
+
+## Response
+
+### 출력 결과
+
+* status : 200 (성공 시)
+* JSON 형식의 return
+
+| Field        | Type   | 설명                    |
+| ------------ | ------ | ----------------------- |
+| rank         | String | 가게의 순위(특정 규칙)  |
+| id           | String | 가게의 ID (고유값)      |
+| name         | String | 가게의 이름             |
+| currentTable | String | 가게의 현재 테이블 수   |
+| totalTable   | String | 가게의 전체 테이블 수   |
+| remainTime   | String | 남은 대기 시간          |
+| lat          | String | latitude(위도) 위치 값  |
+| lng          | String | longitude(경도) 위치 값 |
+
+### Error  처리
+
+### Example
+
+```JSON
+[
+{    
+	"rank":"1",
      "id":"2",
     "name":"인하각",
     "currentTable":"3",
@@ -36,5 +74,7 @@
     "remainTime":"0",
      "lat":"27",
     "lng":"136"
-},
+}
 ]
+```
+
