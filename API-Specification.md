@@ -40,6 +40,7 @@
 | lng          | String | longitude(경도) 위치 값 |
 
 ### Error  처리
+-
 
 ### Example
 
