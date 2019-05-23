@@ -10,3 +10,4 @@
 * [API 실험](https://github.com/Nephelai/Capstone/wiki/Category-API)
 * [API 명세](https://github.com/Nephelai/Capstone/wiki/API-Specification)
 ### Research
+* [특정 process kill](https://github.com/Nephelai/Capstone/wiki/Specific-Port-Process-Kill)
