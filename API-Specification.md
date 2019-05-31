@@ -15,12 +15,12 @@
 
 | CategoryId | CategoryName(String) |
 | ---------- | -------------------- |
-| 5          | 전체(ALL List)       |
 | 0          | 한식(Korean Food)    |
 | 1          | 중식(Chinese Food)   |
 | 2          | 일식(Japanese Food)  |
 | 3          | 서양식(Western Food) |
 | 4          | 분식(BoonSik Food)   |
+| 5          | 전체(ALL List)       |
 
 ### Email 변수
 
