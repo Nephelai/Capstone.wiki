@@ -14,7 +14,7 @@
 
 | CategoryId | CategoryName(String) |
 | ---------- | -------------------- |
-| 100        | 전체(ALL List)       |
+| 6          | 전체(ALL List)       |
 | 0          | 한식(Korean Food)    |
 | 1          | 중식(Chinese Food)   |
 | 2          | 일식(Japanese Food)  |
