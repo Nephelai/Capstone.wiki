@@ -2,9 +2,10 @@
 
 | METHOD | 요청 URL                             | 설명                        |
 | ------ | ------------------------------------ | --------------------------- |
-| GET    | http://52.78.139.153:3000/categories | 카테고리에 맞는 리스트 요청 |
+| GET    | http://15.164.118.54:8080/categories | 카테고리에 맞는 리스트 요청 |
+| POST   | http://15.164.118.54:8080/email      | Email 전송                  |
 
-### Request 변수
+### Category 변수
 
 | Parameters | Type    | 필수여부 | 설명                         |
 | ---------- | ------- | -------- | ---------------------------- |
@@ -20,6 +21,14 @@
 | 2          | 일식(Japanese Food)  |
 | 3          | 서양식(Western Food) |
 | 4          | 분식(BoonSik Food)   |
+
+### Email 변수
+
+| Parameters | Type   | 필수여부 | 설명                      |
+| ---------- | ------ | -------- | ------------------------- |
+| name       | string | YES      | email에 보내지는 예약자명 |
+| number     | string | YES      | 예약자 수                 |
+| phone      | string | YES      | 예약자 휴대폰 번호        |
 
 ## Response
 
@@ -78,4 +87,3 @@
 }
 ]
 ```
-
