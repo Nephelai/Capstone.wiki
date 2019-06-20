@@ -26,6 +26,7 @@
 
 | Parameters | Type   | 필수여부 | 설명                      |
 | ---------- | ------ | -------- | ------------------------- |
+| id         | string | YES      | 가게 ID                 |
 | name       | string | YES      | email에 보내지는 예약자명 |
 | number     | string | YES      | 예약자 수                 |
 | phone      | string | YES      | 예약자 휴대폰 번호        |
